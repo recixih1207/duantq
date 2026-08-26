@@ -1,9 +1,9 @@
 #include <Arduino.h>
 
-#define LED_PIN 13 // giu nguyen chan
+#define LED_PIN 13 // giu nguyen
 #define SENSOR_PIN A0
 
-int threshold = 900; // tang nguong
+int threshold = 1000; // tang nguong
 
 void setup() {
     pinMode(LED_PIN, OUTPUT);
