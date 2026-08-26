@@ -1,6 +1,6 @@
 #include <Arduino.h>
 
-#define LED_PIN 13 // giu nguyen chan
+#define LED_PIN 10 // thay chan
 #define SENSOR_PIN A0
 
 int threshold = 300; // giam nguong
