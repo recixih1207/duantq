@@ -3,7 +3,7 @@
 #define LED_PIN 13 // giu nguyen chan
 #define SENSOR_PIN A0
 
-int threshold = 300; // giam nguong
+int threshold = 900; // tang nguong
 
 void setup() {
     pinMode(LED_PIN, OUTPUT);
